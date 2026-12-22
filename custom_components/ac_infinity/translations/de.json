@@ -1,0 +1,25 @@
+{
+  "config": {
+    "abort": {
+      "no_devices_found": "Keine Geräte im Netzwerk gefunden",
+      "single_instance_allowed": "Bereits eingerichtet. Es ist nur eine Konfiguration möglich.",
+      "not_supported": "Dieses Bluetooth-Gerät oder das Format seiner Advertising-Pakete wird nicht unterstützt.",
+      "already_configured": "Dieses Gerät ist bereits eingerichtet."
+    },
+    "step": {
+      "confirm": {
+        "description": "Möchtest du die Einrichtung starten?"
+      },
+      "user": {
+        "title": "AC Infinity Bluetooth einrichten",
+        "data": {
+          "address": "Gerät"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kommunikation mit dem Controller fehlgeschlagen.",
+      "unknown": "Ein unerwarteter Fehler ist aufgetreten."
+    }
+  }
+}
